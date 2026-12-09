@@ -272,7 +272,7 @@ h1 span{color:#48d2ff;text-shadow:0 2px 8px rgba(8,174,234,.5)}
   </div>
   <div class="container call-row">
     
-    <div class="call-pill">☎ &nbsp; Book a Group – Call us 24/7 &nbsp; <strong>+1-XXX-XXX-XXXX</strong></div>
+    <div class="call-pill">✉ &nbsp; Book a Group – Email: &nbsp; <strong><a href="mailto:info@grouptraveldesk.com">info@grouptraveldesk.com</a></strong></div>
   </div>
 </header>
 
@@ -679,8 +679,7 @@ h1 span{color:#48d2ff;text-shadow:0 2px 8px rgba(8,174,234,.5)}
           <div class="footer-contact">
             <strong>📍 &nbsp; Group Travel Desk LLC</strong>
             <span>305 E Huntland Drive 5th Flr, Austin, TX 78752, United States</span>
-            <span>✉ &nbsp; info@grouptraveldesk.com</span>
-            <span>☎ &nbsp; +1-XXX-XXX-XXXX</span>
+            <span>✉ &nbsp; <a href="mailto:info@grouptraveldesk.com">info@grouptraveldesk.com</a></span>
             <span class="trust">Review us on ★ Trustpilot</span>
           </div>
         </div>
@@ -694,8 +693,7 @@ h1 span{color:#48d2ff;text-shadow:0 2px 8px rgba(8,174,234,.5)}
         </div>
         <p style="font-size:11.5px;line-height:1.6;margin:0 0 10px;color:#555">Need assistance with group flight reservations, seat blocks, or custom itineraries? Our dedicated help desk is available 24/7.</p>
         <div style="display:flex;flex-direction:column;gap:5px;font-size:11.5px">
-          <span style="color:#222">📞 <strong>24/7 Desk Helpline:</strong> <a href="tel:+1800XXXXXXX" style="color:#08aeea;font-weight:700">+1-800-XXX-XXXX</a></span>
-          <span style="color:#222">✉ <strong>Group Help Desk Email:</strong> <a href="mailto:info@grouptraveldesk.com" style="color:#08aeea;font-weight:700">info@grouptraveldesk.com</a></span>
+          <span style="color:#222">✉ <strong>24/7 Group Help Desk Email:</strong> <a href="mailto:info@grouptraveldesk.com" style="color:#08aeea;font-weight:700">info@grouptraveldesk.com</a></span>
           <span style="color:#078a32;font-weight:600">✓ Dedicated Specialists for Corporate, Student &amp; Family Groups</span>
         </div>
       </div>
@@ -709,8 +707,8 @@ h1 span{color:#48d2ff;text-shadow:0 2px 8px rgba(8,174,234,.5)}
 <div class="success-modal" id="successModal" role="dialog" aria-modal="true">
   <div class="success-box">
     <div class="success-icon">✓</div>
-    <h3>Quote Request Submitted!</h3>
-    <p id="successModalMsg">Your flight details have been successfully saved to our database. Our travel specialists will contact you shortly with the best group rates.</p>
+    <h3>Quote Request Submitted</h3>
+    <p id="successModalMsg">Thank you for submitting your details to Group Travel Desk. One of our dedicated travel experts is reviewing your requirements and will be in touch with you shortly with tailored flight offers and exclusive group discounts.</p>
     <button class="success-btn" type="button" onclick="closeSuccessModal()">OK, Great!</button>
   </div>
 </div>
@@ -1038,9 +1036,7 @@ document.getElementById("quoteForm").addEventListener("submit", async function(e
   }
 
   if (savedSuccessfully) {
-    const successMsg = tripType === "Multi City" 
-      ? `Success! Your Multi-City itinerary with ${document.querySelectorAll('#multiCityContainer .multi-city-leg').length} flights has been received and stored in Supabase.`
-      : "Success! Your flight details have been received and saved in Supabase database. Click 'Supabase Database' button in the top bar to verify all saved leads.";
+    const successMsg = "Thank you for submitting your details to Group Travel Desk. One of our dedicated travel experts is reviewing your requirements and will be in touch with you shortly with tailored flight offers and exclusive group discounts.";
     
     openSuccessModal(successMsg);
     
